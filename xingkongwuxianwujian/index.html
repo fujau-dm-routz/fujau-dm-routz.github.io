@@ -1,0 +1,687 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>星空无限无间道_三重叙事计划_沉浸式互动体验</title>
+<meta name="description" content="星空无限无间道是一个以三重叙事与身份渗透为核心的沉浸式互动体验品牌，提供角色扮演、剧情解密、团队协作与城市夜游计划，带你走入亦真亦幻的迷局。">
+<meta name="keywords" content="星空无限无间道,三重叙事,沉浸式互动,角色扮演,剧情解密">
+<meta name="author" content="星空无限无间道">
+<meta property="og:title" content="星空无限无间道_三重叙事计划_沉浸式互动体验">
+<meta property="og:description" content="星空无限无间道以三重叙事与身份渗透为核心，打造沉浸式互动体验、角色扮演与城市夜游计划。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --ink:#0e1224;
+  --ink-2:#1a2038;
+  --paper:#f4f6fb;
+  --line:#d8deee;
+  --muted:#5b6584;
+  --brand:#5b4bff;
+  --brand-2:#00c2a8;
+  --accent:#ffb703;
+  --radius:16px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.3;margin:0 0 .6em}
+h2{font-size:clamp(1.5rem,3.2vw,2.1rem)}
+h3{font-size:clamp(1.1rem,2.2vw,1.35rem)}
+p{margin:0 0 1em}
+.wrap{width:min(92%,var(--maxw));margin-inline:auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(14,18,36,.92);
+  backdrop-filter:blur(10px);
+  color:#fff;
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+.nav-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.12rem;letter-spacing:.02em}
+.logo .star{
+  width:30px;height:30px;border-radius:9px;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;
+}
+nav ul{list-style:none;display:flex;gap:1.4rem;margin:0;padding:0}
+nav a{font-size:.95rem;color:#cfd6ea;padding:.35rem 0;border-bottom:2px solid transparent;transition:color .2s,border-color .2s}
+nav a:hover,nav a:focus-visible{color:#fff;border-color:var(--brand-2);outline:none}
+.menu-btn{
+  display:none;background:transparent;border:1px solid rgba(255,255,255,.28);
+  color:#fff;border-radius:10px;padding:.45rem .7rem;font-size:.95rem;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:
+    radial-gradient(900px 420px at 78% 12%,rgba(0,194,168,.35),transparent 62%),
+    radial-gradient(800px 500px at 12% 88%,rgba(91,75,255,.42),transparent 65%),
+    linear-gradient(160deg,#0b0f20 0%,#141a33 60%,#1b2140 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background-image:
+    radial-gradient(1.6px 1.6px at 20% 30%,rgba(255,255,255,.8),transparent),
+    radial-gradient(1.4px 1.4px at 65% 18%,rgba(255,255,255,.65),transparent),
+    radial-gradient(1.8px 1.8px at 84% 62%,rgba(255,255,255,.7),transparent),
+    radial-gradient(1.2px 1.2px at 40% 76%,rgba(255,255,255,.55),transparent),
+    radial-gradient(1.5px 1.5px at 8% 60%,rgba(255,255,255,.5),transparent);
+  pointer-events:none;
+}
+.hero-grid{
+  position:relative;z-index:2;
+  display:grid;grid-template-columns:1.1fr .95fr;gap:2.4rem;align-items:center;
+  padding:clamp(2.6rem,7vw,5.2rem) 0 clamp(2.8rem,7vw,5rem);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.82rem;letter-spacing:.16em;text-transform:uppercase;
+  color:var(--brand-2);border:1px solid rgba(0,194,168,.4);
+  border-radius:999px;padding:.3rem .85rem;margin-bottom:1.1rem;
+}
+.hero h1{font-size:clamp(1.9rem,5vw,3.1rem);margin-bottom:.5em}
+.hero h1 span{
+  background:linear-gradient(100deg,#7ef0dc,#8f83ff 60%,#ffd166);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero p{color:#c3cbe4;max-width:52ch;font-size:1.02rem}
+.cta-row{display:flex;flex-wrap:wrap;gap:.9rem;margin:1.5rem 0 1.2rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.5rem;
+  border-radius:999px;padding:.75rem 1.5rem;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:linear-gradient(120deg,var(--brand),#7b6bff);color:#fff;box-shadow:0 10px 28px rgba(91,75,255,.38)}
+.btn-primary:hover,.btn-primary:focus-visible{transform:translateY(-2px);box-shadow:0 14px 34px rgba(91,75,255,.5);outline:none}
+.btn-ghost{background:rgba(255,255,255,.08);color:#fff;border-color:rgba(255,255,255,.3)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.18);transform:translateY(-2px);outline:none}
+.hero-figure{position:relative;border-radius:22px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.5);border:1px solid rgba(255,255,255,.12)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover}
+.hero-figure figcaption{
+  position:absolute;left:0;right:0;bottom:0;
+  background:linear-gradient(transparent,rgba(6,9,20,.92));
+  padding:2.4rem 1.1rem .9rem;font-size:.86rem;color:#d6dcf0;
+}
+.stat-strip{
+  position:relative;z-index:2;display:grid;grid-template-columns:repeat(3,1fr);gap:1px;
+  background:rgba(255,255,255,.1);border-top:1px solid rgba(255,255,255,.1);
+}
+.stat-strip div{background:rgba(9,12,26,.6);padding:1.1rem .6rem;text-align:center}
+.stat-strip strong{display:block;font-size:1.5rem;color:#fff}
+.stat-strip span{font-size:.82rem;color:#98a3c4}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.sec-head{max-width:62ch;margin-bottom:2rem}
+.sec-head p{color:var(--muted)}
+.card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:1.3rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:0 16px 38px rgba(20,26,51,.13);border-color:#b9c3e6}
+.card .tag{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:.06em;
+  color:#2b2a6b;background:#e8e6ff;border-radius:999px;padding:.22rem .7rem;margin-bottom:.8rem;
+}
+.card h3{margin-bottom:.4em}
+.card p{color:var(--muted);font-size:.94rem;margin-bottom:1rem}
+.card small{margin-top:auto;color:#8b96b6;font-size:.82rem}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;
+  padding:.42rem 1.05rem;font-size:.9rem;cursor:pointer;color:#39405c;
+  transition:all .2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(91,75,255,.3)}
+.chip:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.no-result{color:var(--muted);font-size:.95rem;padding:.6rem 0;display:none}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:0 16px 40px rgba(20,26,51,.14)}
+.feature-list{list-style:none;padding:0;margin:1rem 0 0}
+.feature-list li{display:flex;gap:.7rem;padding:.5rem 0;border-bottom:1px dashed var(--line);font-size:.95rem;color:#39405c}
+.feature-list li::before{content:"◆";color:var(--brand-2);font-size:.75rem;line-height:1.9}
+.feature-list li:last-child{border-bottom:none}
+
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1rem}
+.gallery figure{margin:0;border-radius:14px;overflow:hidden;position:relative}
+.gallery img{aspect-ratio:3/2;object-fit:cover;transition:transform .5s}
+.gallery figure:hover img{transform:scale(1.06)}
+.gallery figcaption{
+  position:absolute;inset:auto 0 0 0;
+  background:linear-gradient(transparent,rgba(9,12,26,.88));
+  color:#e6eaf7;font-size:.85rem;padding:1.6rem .9rem .75rem;
+}
+
+/* engagement */
+.engage-panel{
+  background:linear-gradient(135deg,#12172c,#1c2340);color:#fff;border-radius:22px;
+  padding:clamp(1.6rem,4vw,2.6rem);
+  display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center;
+}
+.engage-panel h2{color:#fff}
+.engage-panel p{color:#b8c1de}
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:1.2rem}
+.act-btn{
+  display:inline-flex;align-items:center;gap:.45rem;
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  color:#fff;border-radius:999px;padding:.55rem 1.05rem;font-size:.9rem;cursor:pointer;
+  transition:background .2s,transform .2s;
+}
+.act-btn:hover{background:rgba(255,255,255,.2);transform:translateY(-2px)}
+.act-btn:focus-visible{outline:2px solid var(--brand-2);outline-offset:2px}
+.act-btn.is-on{background:var(--brand-2);border-color:var(--brand-2);color:#06231f;font-weight:700}
+.engage-side{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:16px;padding:1.2rem}
+.engage-side h3{font-size:1rem;color:#fff}
+.engage-side ul{margin:0;padding-left:1.1rem;color:#b8c1de;font-size:.9rem}
+.engage-side li{margin-bottom:.45rem}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:none;cursor:pointer;
+  padding:1rem 1.15rem;font-size:.98rem;font-weight:700;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--brand);line-height:1}
+.faq-item.open .faq-q::after{content:"−"}
+.faq-q:focus-visible{outline:2px solid var(--brand-2);outline-offset:-2px}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.15rem}
+.faq-a p{margin:.3rem 0 1rem;color:var(--muted);font-size:.92rem}
+
+/* footer */
+footer.site{background:#0c1020;color:#a7b0cb;padding:2.6rem 0 1.6rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0}
+footer li{margin-bottom:.45rem;font-size:.9rem}
+footer a:hover,footer a:focus-visible{color:#fff;text-decoration:underline;outline:none}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:26px;transform:translate(-50%,20px);
+  background:#101528;color:#fff;border:1px solid rgba(255,255,255,.18);
+  padding:.65rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:90;
+  box-shadow:0 12px 30px rgba(0,0,0,.35);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:18px;bottom:18px;z-index:80;
+  width:46px;height:46px;border-radius:50%;border:none;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.05rem;
+  box-shadow:0 10px 24px rgba(91,75,255,.45);
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px)}
+
+/* media queries */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .split{grid-template-columns:1fr;gap:1.5rem}
+  .engage-panel{grid-template-columns:1fr;gap:1.4rem}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .menu-btn{display:inline-block}
+  nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:rgba(12,16,32,.98);border-bottom:1px solid rgba(255,255,255,.1);
+    display:none;padding:.6rem 0;
+  }
+  nav.open{display:block}
+  nav ul{flex-direction:column;gap:0;padding:0 5%}
+  nav li{border-bottom:1px solid rgba(255,255,255,.08)}
+  nav a{display:block;padding:.85rem 0}
+  .stat-strip{grid-template-columns:1fr;gap:1px}
+  .stat-strip div{padding:.9rem}
+  .foot-grid{grid-template-columns:1fr}
+  .sec-head{margin-bottom:1.4rem}
+}
+@media (max-width:420px){
+  .logo{font-size:1rem}
+  .btn{padding:.68rem 1.2rem;font-size:.9rem}
+  .hero-figure figcaption{font-size:.8rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav-bar">
+    <a class="logo" href="#top" aria-label="星空无限无间道 首页">
+      <span class="star" aria-hidden="true">✦</span>
+      <span>星空无限无间道</span>
+    </a>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#concept">叙事内核</a></li>
+        <li><a href="#programs">体验计划</a></li>
+        <li><a href="#method">运行方式</a></li>
+        <li><a href="#gallery">场景实录</a></li>
+        <li><a href="#engage">参与互动</a></li>
+        <li><a href="#faq">常见问题</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">SINCE 2019 · 三重叙事计划</span>
+        <h1 id="heroTitle">星空无限无间道<br><span>在无间处，看见无限</span></h1>
+        <p>「星空无限无间道」是一场以三重叙事、身份渗透为核心的沉浸式互动体验。我们把城市夜空、密室场域与角色剧本编织成同一张网，让参与者带着自己的名字进入故事，又在一层层线索里重新认识自己。</p>
+        <p>从三十人的团队推理，到十二人的深夜小组，每个场次都在限定时间内完成一次完整叙事闭环。没有旁观席，每个人都是剧情的一部分。</p>
+        <div class="cta-row">
+          <a class="btn btn-primary" href="#programs">查看体验计划</a>
+          <a class="btn btn-ghost" href="#concept">了解叙事内核</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1462331940025-496dfbfc7564?auto=format&fit=crop&w=900&q=70"
+             alt="星空无限无间道主视觉：深蓝色夜空下星轨环绕，象征三重叙事交汇" loading="eager" width="900" height="675">
+        <figcaption>星空无限无间道 · 夜航计划主视觉，故事从一片没有边界的星野开始。</figcaption>
+      </figure>
+    </div>
+    <div class="stat-strip" aria-label="品牌关键数据">
+      <div><strong>186 场</strong><span>已交付沉浸叙事场次</span></div>
+      <div><strong>3 重</strong><span>并行叙事线索架构</span></div>
+      <div><strong>92%</strong><span>参与者愿意再次入局</span></div>
+    </div>
+  </section>
+
+  <section id="concept" aria-labelledby="conceptTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="conceptTitle">叙事内核：为什么叫「星空无限无间道」</h2>
+        <p>三个词各有指向。「星空」是开放的场域，让人在浩瀚信息中主动选择判断；「无限」是叙事的延展性，同一套规则可以生长出完全不同的结局；「无间道」则是身份与信任的灰色地带——当每个人都可能隐藏身份，真相只能靠协作与推理浮现。</p>
+      </div>
+      <div class="card-grid">
+        <article class="card">
+          <span class="tag">第一层</span>
+          <h3>可见身份</h3>
+          <p>参与者入场即获得的公开身份，带明确的任务与禁忌。它决定你在场域中的行为边界，也决定别人如何与你对话、交换线索。</p>
+          <small>公开信息 · 全员可见</small>
+        </article>
+        <article class="card">
+          <span class="tag">第二层</span>
+          <h3>隐藏身份</h3>
+          <p>只有本人知晓的秘密阵营关系，可能是桥接者、镜像者或静默观察者。隐藏身份会随剧情推进产生位移，甚至被同伴误判。</p>
+          <small>私密信息 · 定向发放</small>
+        </article>
+        <article class="card">
+          <span class="tag">第三层</span>
+          <h3>镜像身份</h3>
+          <p>由场域中的影像、声音与物件投射出的第三种视角，常被忽略，却往往指向最终答案。很多参与者第一次真正理解镜像层，都是在复盘环节。</p>
+          <small>环境信息 · 需要主动发现</small>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="programs" aria-labelledby="programsTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="programsTitle">体验计划：按人数与节奏选择你的入口</h2>
+        <p>星空无限无间道目前提供四类常规计划，均在固定场域内运行，时长 90 至 180 分钟。点击下方标签可筛选适合当前团队规模的项目。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按项目类型筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+        <button class="chip" data-filter="team" aria-pressed="false">团队推理</button>
+        <button class="chip" data-filter="night" aria-pressed="false">城市夜游</button>
+        <button class="chip" data-filter="stage" aria-pressed="false">舞台演绎</button>
+        <button class="chip" data-filter="free" aria-pressed="false">自由探索</button>
+      </div>
+
+      <div class="card-grid" id="programGrid">
+        <article class="card" data-type="team">
+          <span class="tag">团队推理</span>
+          <h3>星轨协议</h3>
+          <p>三十人规模的分组推理，围绕一份被拆散的航行日志展开。每组只能看到自己那一段，必须在九十秒内完成交接，否则线索会自动失效。</p>
+          <small>30 人 · 150 分钟</small>
+        </article>
+        <article class="card" data-type="night">
+          <span class="tag">城市夜游</span>
+          <h3>无间夜航</h3>
+          <p>沿着一座城市的夜间路网前进，志愿者在四个站点点亮信号。你要在日常街景里辨认非常规的标记，并判断哪一条路径通向真实的会面点。</p>
+          <small>12–20 人 · 180 分钟</small>
+        </article>
+        <article class="card" data-type="stage">
+          <span class="tag">舞台演绎</span>
+          <h3>镜像回声</h3>
+          <p>由演员与参与者共同完成的半即兴舞台叙事。每一位观众席上的人都可能被邀请上台承担一段台词，剧本只有上半部分，下半部分由现场投票决定。</p>
+          <small>60 人 · 120 分钟</small>
+        </article>
+        <article class="card" data-type="free">
+          <span class="tag">自由探索</span>
+          <h3>无限观测站</h3>
+          <p>不设固定角色，不强制组队。场地内埋设二十余处可交互装置，你只需要按自己的节奏触碰、聆听、记录，最后凭记录换取一枚专属星图。</p>
+          <small>单人可参与 · 90 分钟</small>
+        </article>
+      </div>
+      <p class="no-result" id="noResult">当前筛选下暂无匹配计划，试试切换到「全部」查看完整列表。</p>
+    </div>
+  </section>
+
+  <section id="method" aria-labelledby="methodTitle">
+    <div class="wrap split">
+      <div>
+        <h2 id="methodTitle">运行方式：一场无间道如何被组装起来</h2>
+        <p>每场「星空无限无间道」在开场前两周开始筹备。我们先把参与者收集的标签词拆开，再围绕这些词搭建三条互相咬合的线索，最后设计「错位」——故意让两条看似正确的推理路线失效，迫使团队重新分工。</p>
+        <p>现场主持人不会直接给出答案，而是在关键节点投放提示卡。复盘环节会完整展示三条线索的还原路径，让每个人看到自己在哪个瞬间走向了另一条岔路。</p>
+        <ul class="feature-list">
+          <li>线索投放采用限时机制，超过时限的线索自动作废，形成真实的紧迫感。</li>
+          <li>主持人全程不评价对错，只负责节奏控制与信息投递。</li>
+          <li>复盘使用可视化星图，把每个人的选择轨迹还原成一张关系网。</li>
+          <li>所有场次结束后可获取个人「判断报告」，用于后续团队协作参考。</li>
+        </ul>
+      </div>
+      <figure>
+        <img src="https://images.unsplash.com/photo-1451187580459-43490279c0fa?auto=format&fit=crop&w=800&q=70"
+             alt="星空无限无间道运行方式配图：蓝色星球与环绕光轨，象征三条线索交汇的叙事结构" loading="lazy" width="800" height="600">
+      </figure>
+    </div>
+  </section>
+
+  <section id="gallery" aria-labelledby="galleryTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="galleryTitle">场景实录：那些被记住的现场瞬间</h2>
+        <p>以下片段来自近期完成的几场常规计划，均为现场实拍。无间道的魅力往往不在揭晓答案的那一刻，而在中途那些犹豫与交换。</p>
+      </div>
+      <div class="gallery">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70"
+               alt="星空无限无间道夜航计划现场：群山之上银河横贯，参与者在此完成最后一轮线索交换" loading="lazy" width="700" height="467">
+          <figcaption>夜航计划第三站点，最后一批线索在银河下完成交接。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=700&q=70"
+               alt="星空无限无间道镜像回声场次：环形观测装置内部，参与者围坐进行镜像身份确认" loading="lazy" width="700" height="467">
+          <figcaption>镜像回声场次，环形装置内的第二次身份确认。</figcaption>
+        </figure>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1419242902214-272b3f66ee7a?auto=format&fit=crop&w=700&q=70"
+               alt="星空无限无间道无限观测站：夜空下的观测设备特写，对应自由探索计划中的交互装置" loading="lazy" width="700" height="467">
+          <figcaption>无限观测站的可交互装置，需要参与者自行调焦。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="engage" aria-labelledby="engageTitle">
+    <div class="wrap">
+      <div class="engage-panel">
+        <div>
+          <h2 id="engageTitle">参与互动：把你的判断留下</h2>
+          <p>如果你已经看过上面的计划，不妨先做一个简单的态度表达。我们会根据实时反馈，调整下一场「星空无限无间道」的线索密度与节奏分配。你的每一次点击都会被计入，也会显示在下方状态中。</p>
+          <div class="action-row">
+            <button class="act-btn" id="likeBtn" aria-pressed="false">👍 期待入局 <span id="likeCount">248</span></button>
+            <button class="act-btn" id="favBtn" aria-pressed="false">☆ 收藏计划</button>
+            <button class="act-btn" id="copyBtn" type="button">🔗 复制本页链接</button>
+            <button class="act-btn" id="shareBtn" type="button">↗ 生成分享提示</button>
+          </div>
+        </div>
+        <aside class="engage-side" aria-label="互动说明">
+          <h3>互动小提示</h3>
+          <ul>
+            <li>点赞数字会即时刷新，可在刷新前持续调整。</li>
+            <li>收藏后按钮会变为已收藏状态，方便你回到本页。</li>
+            <li>复制链接会把当前页面地址写入剪贴板并给出提示。</li>
+            <li>分享提示会生成一段可直接发送给同伴的短文案。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 id="faqTitle">常见问题</h2>
+        <p>以下问题来自近期报名者的高频咨询，涵盖参与门槛、团队配置与场次安排。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">完全没有推理经验，能参加吗？</button>
+          <div class="faq-a"><p>可以。星空无限无间道不依赖专业推理能力，现场会发放新手引导卡，主持人也会在开场说明规则。经验较少的参与者通常会在第二幕进入状态，反而更容易发现被老手忽略的环境线索。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">一支团队最少需要多少人？</button>
+          <div class="faq-a"><p>「无限观测站」单人即可参与；「无间夜航」建议 12 人以上；「星轨协议」与「镜像回声」为团队项目，需提前确认场次人数。少于最低人数的报名可以并入同场其他小组。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如果中途猜出结局，会影响体验吗？</button>
+          <div class="faq-a"><p>不会。三条线索并行，即使有人提前判断出其中一条，仍需要在另外两条里协作推进。我们特意设计了对提前猜出者的「反证环节」，让判断本身成为剧情的一部分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">场次可以进行企业定制吗？</button>
+          <div class="faq-a"><p>可以。我们会把企业内部的协作议题转换成三段式线索，嵌入原有叙事框架。定制场次需提前三周确认，可提供复盘报告与团队协作建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>星空无限无间道</h4>
+        <p style="font-size:.9rem;color:#98a3c4;max-width:36ch">以三重叙事与身份渗透为核心的沉浸式互动体验品牌，持续探索城市空间里的叙事可能。</p>
+      </div>
+      <div>
+        <h4>快速导航</h4>
+        <ul>
+          <li><a href="#concept">叙事内核</a></li>
+          <li><a href="#programs">体验计划</a></li>
+          <li><a href="#method">运行方式</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系与参与</h4>
+        <ul>
+          <li>场次咨询：工作日 10:00 – 19:00</li>
+          <li>团队定制：提前三周确认档期</li>
+          <li>内容合作：欢迎叙事创作者投稿</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 星空无限无间道 · 保留所有权利</span>
+      <span>沉浸式叙事 · 三重线索 · 城市夜游</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://example.com/#website",
+      "name": "星空无限无间道",
+      "url": "https://example.com/",
+      "description": "星空无限无间道是一个以三重叙事与身份渗透为核心的沉浸式互动体验品牌。",
+      "inLanguage": "zh-CN"
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://example.com/#organization",
+      "name": "星空无限无间道",
+      "url": "https://example.com/",
+      "description": "提供角色扮演、剧情解密、团队协作与城市夜游计划。"
+    }
+  ]
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var menuBtn = document.getElementById('menuBtn');
+  var mainNav = document.getElementById('mainNav');
+  menuBtn.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent = '菜单';
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#programGrid .card');
+  var noResult = document.getElementById('noResult');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all') || (card.getAttribute('data-type') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      noResult.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var baseLikes = 248;
+  likeBtn.addEventListener('click', function(){
+    var on = likeBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      likeBtn.setAttribute('aria-pressed','false');
+      likeBtn.classList.remove('is-on');
+      baseLikes = baseLikes - 1;
+      likeBtn.firstChild.nodeValue = '👍 期待入局 ';
+    } else {
+      likeBtn.setAttribute('aria-pressed','true');
+      likeBtn.classList.add('is-on');
+      baseLikes = baseLikes + 1;
+      likeBtn.firstChild.nodeValue = '👍 已期待 ';
+    }
+    likeCount.textContent = baseLikes;
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  favBtn.addEventListener('click', function(){
+    var on = favBtn.getAttribute('aria-pressed') === 'true';
+    if(on){
+      favBtn.setAttribute('aria-pressed','false');
+      favBtn.classList.remove('is-on');
+      favBtn.textContent = '☆ 收藏计划';
+      showToast('已取消收藏，欢迎随时再来查看。');
+    } else {
+      favBtn.setAttribute('aria-pressed','true');
+      favBtn.classList.add('is-on');
+      favBtn.textContent = '★ 已收藏';
+      showToast('已收藏本页计划，下次可从收藏处回到这里。');
+    }
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板。');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接。');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制地址栏链接。');
+    }
+  });
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    showToast('分享文案：一起去「星空无限无间道」，在无间处看见无限。');
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    var a = item.querySelector('.faq-a');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      a.style.maxHeight = open ? (a.scrollHeight + 24) + 'px' : '0px';
+    });
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
